@@ -28,7 +28,7 @@ from KDTree_vis import plot_query_and_nearest_clean
 
 plot_query_and_nearest_clean("results.csv", save_html="map.html")
 ```
-![alt text](KD-Tree-Geospatial-Nearest-Neighbor-Matching\Nearest-neighbour.png)
+![alt text](Nearest-neighbour.png)
 
 ## Features
 
